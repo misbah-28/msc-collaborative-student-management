@@ -1,14 +1,10 @@
-def display_student():
-    print("\n--- Student Details ---")
+# Student Display Module
 
-    name = input("Enter student name: ")
-    roll_no = input("Enter roll number: ")
-    course = input("Enter course name: ")
-
-    print("\nStudent Information")
-    print("Name:", name)
+def display_student(name, roll_no, course):
+    print("\n--- Student Information ---")
+    print("Student Name:", name)
     print("Roll Number:", roll_no)
     print("Course:", course)
+    print("Student details displayed successfully!")
 
-
-display_student()
+display_student("Misbah", "101", "MSc Computer Science")
